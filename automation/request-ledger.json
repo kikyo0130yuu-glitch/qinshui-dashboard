@@ -4,7 +4,7 @@
   "requests": {
     "2026-10": 54,
     "2026-11": 60,
-    "2026-12": 2
+    "2026-12": 4
   },
   "initializationBasis": "Existing local service request counts; user confirmed this is the only calling project. Account console usage not inspected.",
   "lastResult": {
@@ -15,10 +15,10 @@
     "completedAt": "2026-10-07T23:27:18.088Z"
   },
   "pending": {
-    "runId": "46640611075:1",
+    "runId": "46937023471:1",
     "month": "2026-12",
-    "before": 0,
+    "before": 2,
     "allocation": 2,
-    "reservedAt": "2026-12-01T11:52:35.681Z"
+    "reservedAt": "2026-12-02T18:13:55.135Z"
   }
 }
